@@ -1,8 +1,8 @@
 - 👋 Hi, I’m @Cosibe
-- 👀 I’m interested in Web coding
-- 🌱 I’m currently learning html email developing
-- 💞️ I’m looking to collaborate on any email project
-- 📫 How to reach me email: cosibekelly@gmail.com; phone: +447706529322
+- 👀 I’m interested in Network Security
+- 🌱 I’m currently learning Networking Engineering
+- 💞️ I’m looking to collaborate on any Networking Project
+- 📫 How to reach me email: cosibekelly@gmail.com; phone: +447754772889
 
 <!---
 Cosibe/Cosibe is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
